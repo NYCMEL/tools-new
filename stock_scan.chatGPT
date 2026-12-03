@@ -72,9 +72,10 @@ Use separate rows when a stock qualifies for both signals.
 
 After the table, provide a short plain-English interpretation for each qualifying stock. Clearly identify signals that are strong, moderate, or weak.
 
-PDF REQUIREMENT
+#PDF REQUIREMENT
+#Create a clean, downloadable landscape PDF containing:
 
-Create a clean, downloadable landscape PDF containing:
+CREATE a sortable table containing and display it on the scren:
 
 * Report title
 * Date and time generated
@@ -85,7 +86,7 @@ Create a clean, downloadable landscape PDF containing:
 
 “Historical recovery estimates are informational only. They are not guarantees, predictions, or investment advice.”
 
-If no stocks qualify, display “NOTHING TO REPORT!” and still create the PDF.
+If no stocks qualify, display “NOTHING TO REPORT!”
 
 DATA REQUIREMENTS
 
